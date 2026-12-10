@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Project: Campus Event Board
+    Author: Ralph Arthur
+    Course: Full-Stack Web Application Development
+    Graphics: Custom SVG graphics created for this project
+    Development assistance: ChatGPT used for learning,
+    code guidance, and troubleshooting.
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Event Board | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Dark blue square logo containing the text CEB for Campus Event Board"
+            class="logo">
+        <h1>Campus Event Board</h1>
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">☰ Menu</button>
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="register.html">Register</a>
+            <a href="about.html">About &amp; Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Event Registration</h2>
+        <p>Complete the form below to register for a campus event.</p>
+
+        <form id="registration-form" novalidate>
+
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name">
+            <span id="first-name-error"></span>
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name">
+            <span id="last-name-error"></span>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email">
+            <span id="email-error"></span>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone">
+            <span id="phone-error"></span>
+
+            <label for="event">Select Event:</label>
+            <select id="event">
+                <option value="">Choose an event</option>
+            </select>
+            <span id="event-error"></span>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" min="1" max="4">
+            <span id="guests-error"></span>
+
+            <button type="submit">Register</button>
+        </form>
+        <div id="confirmation"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Ralph Arthur</p>
+    </footer>
+    <script src="events.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Project: Campus Event Board
+    Author: Ralph Arthur
+    Course: Full-Stack Web Application Development
+    Graphics: Custom SVG graphics created for this project
+    Development assistance: ChatGPT used for learning,
+    code guidance, and troubleshooting.
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Event Board | Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Dark blue square logo containing the text CEB for Campus Event Board"
+            class="logo">
+        <h1>Campus Event Board</h1>
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">☰ Menu</button>
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="register.html">Register</a>
+            <a href="about.html">About &amp; Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Upcoming Campus Events</h2>
+        <p>Browse and search for upcoming campus activities.</p>
+        <div class="filters">
+            <label for="search">Search Events:</label>
+            <input type="text" id="search" placeholder="Search events">
+
+            <label for="category">Category:</label>
+            <select id="category">
+                <option value="All">All Categories</option>
+                <option value="Career">Career</option>
+                <option value="Sports">Sports</option>
+                <option value="Academic">Academic</option>
+            </select>
+        </div>
+        <div id="event-list"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Ralph Arthur</p>
+    </footer>
+    <script src="events.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
